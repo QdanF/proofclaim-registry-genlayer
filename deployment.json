@@ -1,0 +1,112 @@
+{
+  "test": {
+    "windowSeconds": 300,
+    "deployTx": "0xb8afc441c28f6b39bef65bcaca8d8dfdb2c9627f55cf1297fe58ec507dfb6144",
+    "deployer": "0x90890e09266e8BCC51542A94237B67826C16b5C5",
+    "txs": {
+      "submit": "0xb09985ffd4470c3da1d0fade74ee3525d6e5da4e5cbd63f954749b4f14aa3d14",
+      "submitInfo": {
+        "hash": "0xb09985ffd4470c3da1d0fade74ee3525d6e5da4e5cbd63f954749b4f14aa3d14",
+        "status": "FINALIZED",
+        "result": "MAJORITY_AGREE",
+        "execution": "SUCCESS",
+        "validators": [
+          "validator:agree:SUCCESS",
+          "validator:idle:ERROR",
+          "validator:agree:SUCCESS",
+          "validator:agree:SUCCESS"
+        ],
+        "seconds": 36
+      },
+      "adjudicate": "0xb3bc144b6166b28ec45d85318297cad8dbd98b6e18f52a60f1e70d81450b0e35",
+      "adjudicateInfo": {
+        "hash": "0xb3bc144b6166b28ec45d85318297cad8dbd98b6e18f52a60f1e70d81450b0e35",
+        "status": "FINALIZED",
+        "result": "MAJORITY_AGREE",
+        "execution": "SUCCESS",
+        "validators": [
+          "validator:idle:ERROR",
+          "validator:agree:SUCCESS",
+          "validator:agree:SUCCESS",
+          "validator:idle:ERROR"
+        ],
+        "seconds": 42
+      },
+      "finalize_claim": "0x50c0a3687bcf8d88f8d7d20defabc5c4abf3a79dfa8417807c1b7c8c7d9b8d9a",
+      "finalize_claimInfo": {
+        "hash": "0x50c0a3687bcf8d88f8d7d20defabc5c4abf3a79dfa8417807c1b7c8c7d9b8d9a",
+        "status": "FINALIZED",
+        "result": "MAJORITY_AGREE",
+        "execution": "SUCCESS",
+        "validators": [
+          "validator:agree:SUCCESS",
+          "validator:agree:SUCCESS",
+          "validator:idle:ERROR",
+          "validator:agree:SUCCESS"
+        ],
+        "seconds": 37
+      }
+    },
+    "address": "0x6f2Ff618Eaad1b54Bf4c6a2D0fb4785b88e92887",
+    "deployInfo": {
+      "hash": "0xb8afc441c28f6b39bef65bcaca8d8dfdb2c9627f55cf1297fe58ec507dfb6144",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:idle:ERROR",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:agree:SUCCESS"
+      ],
+      "seconds": 37
+    },
+    "claim": {
+      "title": "Nonabelian 2D strip submission record (yang-mills PR #104)",
+      "statement": "The public submission record pinned at merge commit d842308ca871b5d5b5383d341a8897c3d2b893a3 of MuncleUscles/yang-mills PR #104 is a formal lemma record for problem \"yang-mills\" titled \"Exact nonabelian 2D strip: plaquette independence and area decay\", whose claim covers an arbitrary finite group G (nonabelian allowed), an exact boundary-holonomy law, a factorised partition function, and quantitative area decay / boundary holonomy becoming uniform.",
+      "criteria": "SUPPORTED only if the fetched evidence itself shows ALL of: (1) \"problem\": \"yang-mills\" and \"kind\": \"lemma\"; (2) the exact title \"Exact nonabelian 2D strip: plaquette independence and area decay\"; (3) an arbitrary finite group G with nonabelian allowed; (4) an exact boundary-holonomy law; (5) the partition function factorising; (6) area decay and the boundary holonomy becoming uniform. If any item is absent or contradicted, REFUTED. If the page cannot be fetched, INSUFFICIENT. This judges the public record only, not a re-run of the Lean kernel.",
+      "evidence_url": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/d842308ca871b5d5b5383d341a8897c3d2b893a3/research/submissions/nonabelian-2d-strip-exact-area-decay.json"
+    }
+  },
+  "final": {
+    "windowSeconds": 86400,
+    "deployTx": "0x6d7cc3f1ba3ac66f5699d6ff79499841a68e6d1df511450384894d2af400a738",
+    "deployer": "0x90890e09266e8BCC51542A94237B67826C16b5C5",
+    "txs": {
+      "submit": "0x353817a89fd5025957b4b29469c3c4477d817552e7a7ebc6985d91924aa89675",
+      "submitInfo": {
+        "hash": "0x353817a89fd5025957b4b29469c3c4477d817552e7a7ebc6985d91924aa89675",
+        "status": "FINALIZED",
+        "result": "MAJORITY_AGREE",
+        "execution": "SUCCESS",
+        "validators": [
+          "validator:agree:SUCCESS",
+          "validator:idle:ERROR",
+          "validator:agree:SUCCESS",
+          "validator:idle:ERROR"
+        ],
+        "seconds": 37
+      }
+    },
+    "address": "0x404e280A7c875743233464326d15E85156134a01",
+    "deployInfo": {
+      "hash": "0x6d7cc3f1ba3ac66f5699d6ff79499841a68e6d1df511450384894d2af400a738",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "validators": [
+        "validator:idle:ERROR",
+        "validator:idle:ERROR",
+        "validator:agree:SUCCESS",
+        "validator:agree:SUCCESS"
+      ],
+      "seconds": 37
+    },
+    "claim": {
+      "title": "Nonabelian 2D strip submission record (yang-mills PR #104)",
+      "statement": "The public submission record pinned at merge commit d842308ca871b5d5b5383d341a8897c3d2b893a3 of MuncleUscles/yang-mills PR #104 is a formal lemma record for problem \"yang-mills\" titled \"Exact nonabelian 2D strip: plaquette independence and area decay\", whose claim covers an arbitrary finite group G (nonabelian allowed), an exact boundary-holonomy law, a factorised partition function, and quantitative area decay / boundary holonomy becoming uniform.",
+      "criteria": "SUPPORTED only if the fetched evidence itself shows ALL of: (1) \"problem\": \"yang-mills\" and \"kind\": \"lemma\"; (2) the exact title \"Exact nonabelian 2D strip: plaquette independence and area decay\"; (3) an arbitrary finite group G with nonabelian allowed; (4) an exact boundary-holonomy law; (5) the partition function factorising; (6) area decay and the boundary holonomy becoming uniform. If any item is absent or contradicted, REFUTED. If the page cannot be fetched, INSUFFICIENT. This judges the public record only, not a re-run of the Lean kernel.",
+      "evidence_url": "https://raw.githubusercontent.com/MuncleUscles/yang-mills/d842308ca871b5d5b5383d341a8897c3d2b893a3/research/submissions/nonabelian-2d-strip-exact-area-decay.json"
+    }
+  }
+}
